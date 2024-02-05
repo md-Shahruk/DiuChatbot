@@ -1,4 +1,6 @@
 # import necessary laibraries
+import utils.transport
+import utils.session
 import webbrowser
 import nltk
 from nltk.stem import WordNetLemmatizer
